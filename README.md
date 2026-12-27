@@ -1,5 +1,7 @@
 # Agentic AI Studio
 
+**Live Deployment:** https://agentic-ai-studio-vert.vercel.app
+
 Educational capability showcase for **Agentic AI (multi-agent & system-level paradigms)** — progressing from beginner mental models to intermediate topologies and professional governance patterns.
 
 Runs 100% locally with deterministic simulated execution: **no external LLM API keys, no external network calls, and no external CDN assets**.
