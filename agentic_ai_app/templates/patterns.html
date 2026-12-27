@@ -1,0 +1,90 @@
+<section class="hero-section">
+  <span class="tier-badge">$tier_badge</span>
+  <h1>$hero_title</h1>
+  <p class="lead">$hero_lead</p>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>1. Agent-to-Agent (A2A) Interoperability</h2>
+    <p>While MCP standardizes vertical agent-to-tool connections, A2A concepts govern horizontal agent-to-agent coordination across trust boundaries.</p>
+  </div>
+  <div class="card-grid">
+    <article class="concept-card">
+      <h3>Capability Discovery (Agent Cards)</h3>
+      <p>Remote agents publish structured capability manifests declaring supported skills, input/output schemas, auth requirements, and latency SLAs before delegation.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Explicit Task Lifecycle</h3>
+      <p>Tasks move through observable states: <code>submitted &rarr; working &rarr; input_required &rarr; completed / failed</code>, enabling asynchronous pause, polling, and cancellation.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Structured Artifact Exchange</h3>
+      <p>Specialists exchange typed JSON/document artifacts rather than raw internal chain-of-thought logs, preserving privacy and reducing token amplification.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Cross-Boundary Trust Validation</h3>
+      <p>Every incoming inter-agent payload is treated as untrusted input—authenticated, schema-checked, and stripped of directive overrides before entering another agent's context.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>2. Human-in-the-Loop (HITL) Governance</h2>
+    <p>High-impact autonomous workflows require deterministic pause-and-resume gates rather than blind end-to-end execution.</p>
+  </div>
+  <div class="callout-panel">
+    <div class="callout-eyebrow">Governance Pattern · Pause &amp; Sign-Off</div>
+    <h3>Risk-Tiered Approval Gates</h3>
+    <p>
+      Low-risk read-only actions can flow through a <code>PolicyGate</code> (<code>auto_approve</code>), whereas
+      schema migrations, financial disbursements, or external communications transition into
+      <code>input_required</code> so a <code>HumanOperator</code> can inspect the diff, approve, or reject with an immutable audit trail.
+    </p>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>3. Failure Modes &amp; Production Resilience</h2>
+    <p>Multi-agent systems introduce failure classes that single-agent systems never encounter—and require layered defenses.</p>
+  </div>
+  <div class="card-grid">
+    <article class="concept-card">
+      <h3>Cascading Hallucinations</h3>
+      <p><strong>Risk:</strong> An unverified assumption from Agent A is treated as ground truth by Agent B and amplified downstream.<br><strong>Mitigation:</strong> Schema contracts, Skeptic verification passes, and source provenance checks per hop.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Unbounded Chatter &amp; Retry Loops</h3>
+      <p><strong>Risk:</strong> Two agents endlessly bounce work back and forth or retry conflicting edits.<br><strong>Mitigation:</strong> Runtime circuit breakers on repeated hop cycles plus global step and token budgets.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Indirect Prompt Injection Propagation</h3>
+      <p><strong>Risk:</strong> Malicious text scraped by a ResearchAgent hijacks downstream Analyst or Executor agents.<br><strong>Mitigation:</strong> Per-hop sanitization guardrails, strict instruction/data separation, and least-privilege tool scoping.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Coordination Overhead &amp; Observability</h3>
+      <p><strong>Risk:</strong> Multi-hop serialization spikes latency and obscures root causes.<br><strong>Mitigation:</strong> Distributed trace IDs across every handoff, bounded max rounds, and escalation to HITL or fallback agents.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>4. Production Evaluation Metrics</h2>
+    <p>Evaluate the entire orchestration plane—not just individual LLM prompts.</p>
+  </div>
+  <div class="code-panel">
+    <pre><code>1. End-to-End Goal Completion Rate   : % of multi-hop tasks reaching verified completion
+2. Handoff &amp; Routing Precision       : % of delegations routed to the right specialist on 1st try
+3. Consensus Convergence Rate        : % of debate/blackboard runs meeting threshold within budget
+4. Guardrail &amp; HITL Intervention Rate: Precision/recall of circuit breakers &amp; human escalations
+5. System Cost &amp; Latency per Outcome : Total tokens + wall-clock ms across all hops</code></pre>
+  </div>
+</section>
+
+<nav class="tier-pager" aria-label="Curriculum progression">
+  <a class="pager-link" href="/workflows">&larr; Interactive Lab</a>
+  <a class="pager-link pager-next" href="/compare">Next: Side-by-Side Comparison &rarr;</a>
+</nav>

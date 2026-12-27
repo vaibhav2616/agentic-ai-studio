@@ -1,0 +1,87 @@
+<section class="hero-section">
+  <span class="tier-badge">$tier_badge</span>
+  <h1>$hero_title</h1>
+  <p class="lead">$hero_lead</p>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>1. What Is Agentic AI?</h2>
+    <p>Agentic AI shifts focus from a single reasoning model to a coordinated software system built for open-ended, multi-step goals.</p>
+  </div>
+  <div class="card-grid">
+    <article class="concept-card">
+      <h3>System-Level Definition</h3>
+      <p>
+        <strong>Agentic AI</strong> is an architectural paradigm in which software autonomously formulates sub-goals,
+        delegates work across specialized agents or workflows, adapts to dynamic feedback or failures, and enforces
+        governance checkpoints across long-horizon objectives.
+      </p>
+    </article>
+    <article class="concept-card">
+      <h3>The Everyday Analogy</h3>
+      <p>
+        Think of an <strong>engineering or surgical operations team</strong>: a triage coordinator breaks down the mission,
+        domain specialists contribute focused analysis, peer reviewers challenge assumptions on a shared whiteboard,
+        and a lead signs off on high-risk checklists before action.
+      </p>
+    </article>
+  </div>
+</section>
+
+$distinction_callout_html
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>2. The Shift from Single Agent to System Agency</h2>
+    <p>Four foundational pillars explain what changes when you scale from one agent to an agentic system.</p>
+  </div>
+  <div class="card-grid">
+    <article class="concept-card">
+      <h3>Goal Formulation &amp; Decomposition</h3>
+      <p>Instead of following one static prompt, an orchestrator splits ambiguous objectives into bounded sub-goals with explicit success criteria and retry budgets.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Role Specialization &amp; Scoped Context</h3>
+      <p>Research, analysis, and compliance live in separate specialists with narrow permissions and smaller, cleaner context windows—preventing prompt bloat.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Shared State &amp; Coordination</h3>
+      <p>Agents communicate through structured handoff contracts, critique rounds, or a shared blackboard rather than leaking raw conversational history everywhere.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Governance &amp; Adaptability</h3>
+      <p>Systems re-route around specialist failures, halt runaway loops via circuit breakers, and pause at Human-in-the-Loop (HITL) gates for high-impact decisions.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>3. Beginner Glossary</h2>
+    <p>Essential terms you will see throughout Architecture, Interactive Lab, and Production Patterns.</p>
+  </div>
+  <div class="card-grid">
+    <article class="concept-card">
+      <h3>Orchestrator / Supervisor</h3>
+      <p>The routing coordinator that decomposes goals, dispatches specialists, tracks budgets, and synthesizes final deliverables.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Handoff</h3>
+      <p>A stateful transfer of control and scoped context from one agent to another specialist when domain expertise or policy review is needed.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Shared Blackboard</h3>
+      <p>A structured state workspace where multiple agents post proposals, critiques, and verified artifacts asynchronously or in rounds.</p>
+    </article>
+    <article class="concept-card">
+      <h3>HITL Gate</h3>
+      <p>A Human-in-the-Loop checkpoint where an agentic workflow transitions to <code>input_required</code> and pauses until an operator approves or rejects.</p>
+    </article>
+  </div>
+</section>
+
+<nav class="tier-pager" aria-label="Curriculum progression">
+  <a class="pager-link" href="/">&larr; Overview</a>
+  <a class="pager-link pager-next" href="/architecture">Next: Intermediate Architecture &rarr;</a>
+</nav>

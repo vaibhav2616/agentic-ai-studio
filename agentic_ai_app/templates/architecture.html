@@ -1,0 +1,67 @@
+<section class="hero-section">
+  <span class="tier-badge">$tier_badge</span>
+  <h1>$hero_title</h1>
+  <p class="lead">$hero_lead</p>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>1. System Topology Diagram</h2>
+    <p>How a Supervisor/Router coordinates specialized agents over a Shared Blackboard and enforces a HITL Governance Gate.</p>
+  </div>
+  <div class="diagram-box">
+    $diagram_svg
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>2. Four Core Multi-Agent Topologies</h2>
+    <p>Selecting the right topology determines context isolation, latency, failure recovery, and auditability.</p>
+  </div>
+  <div class="card-grid">
+    <article class="concept-card">
+      <h3>Supervisor (Orchestrator-Workers)</h3>
+      <p>A central coordinator decomposes the user goal, dispatches scoped payloads to specialists (Research, Analyst, Compliance), handles timeouts/rejections, and synthesizes the final artifact.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Hierarchical Teams</h3>
+      <p>Multi-tier delegation (e.g., Supervisor &rarr; OpsLead &rarr; Workers) isolates departmental context windows and mirrors organizational approval chains.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Peer-to-Peer Debate &amp; Blackboard</h3>
+      <p>Proposer, Skeptic, and Synthesizer critique proposals across structured rounds or read/write a shared blackboard until agreement reaches a consensus threshold.</p>
+    </article>
+    <article class="concept-card">
+      <h3>Dynamic Handoffs</h3>
+      <p>Stateful transfer of control between specialists (such as Triage &rarr; Billing &rarr; Compliance) passing only minimal verified state rather than full chat logs.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>3. State &amp; Handoff Contract Example</h2>
+    <p>Clean agentic systems pass typed state envelopes—not raw, unbounded prose—across agent boundaries.</p>
+  </div>
+  <div class="code-panel">
+    <pre><code>{
+  "task_id": "a2a-7041",
+  "state": "working",
+  "round": 2,
+  "max_rounds": 5,
+  "handoff": {
+    "from": "ComplianceAgent",
+    "to": "SupervisorAgent",
+    "verdict": "rejected",
+    "directive": "add_regional_residency_controls"
+  },
+  "blackboard_refs": ["research_brief_v1", "risk_matrix_v1"]
+}</code></pre>
+  </div>
+</section>
+
+<nav class="tier-pager" aria-label="Curriculum progression">
+  <a class="pager-link" href="/foundations">&larr; Beginner Foundations</a>
+  <a class="pager-link pager-next" href="/workflows">Next: Interactive Lab &rarr;</a>
+</nav>

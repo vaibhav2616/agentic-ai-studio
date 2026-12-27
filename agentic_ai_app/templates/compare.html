@@ -1,0 +1,77 @@
+<section class="hero-section">
+  <span class="tier-badge">$tier_badge</span>
+  <h1>$hero_title</h1>
+  <p class="lead">$hero_lead</p>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>1. Architectural Comparison Matrix</h2>
+    <p>Side-by-side breakdown of single-agent components versus multi-agent Agentic AI systems.</p>
+  </div>
+  <div class="table-wrap">
+    <table id="comparison-matrix" class="comparison-table">
+      <thead>
+        <tr>
+          <th scope="col">Dimension</th>
+          <th scope="col">AI Agents (Single-Agent)</th>
+          <th scope="col">Agentic AI (System / Multi-Agent)</th>
+        </tr>
+      </thead>
+      <tbody>
+        $matrix_rows_html
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-header">
+    <h2>2. Interactive Paradigm Recommender</h2>
+    <p>Score your workload characteristics using the deterministic architecture rubric to decide between a single AI Agent, Hybrid, or Agentic AI system.</p>
+  </div>
+  <div class="compare-layout">
+    <form id="compare-form" class="compare-form" novalidate>
+      <div class="form-field">
+        <label for="compare-ambiguity" class="field-label">Task Ambiguity (1 = Clear Spec, 5 = Open-Ended)</label>
+        <input id="compare-ambiguity" name="task_ambiguity" type="number" min="1" max="5" step="1" value="4" required>
+      </div>
+      <div class="form-field">
+        <label for="compare-subtasks" class="field-label">Subtask Count (1–10)</label>
+        <input id="compare-subtasks" name="subtask_count" type="number" min="1" max="10" step="1" value="6" required>
+      </div>
+      <div class="form-field checkbox-field">
+        <label class="checkbox-label">
+          <input id="compare-specialization" name="requires_specialization" type="checkbox" checked>
+          <span>Requires Distinct Domain Specialization</span>
+        </label>
+      </div>
+      <div class="form-field checkbox-field">
+        <label class="checkbox-label">
+          <input id="compare-hitl" name="requires_human_approval" type="checkbox" checked>
+          <span>Requires Human-in-the-Loop (HITL) Approval</span>
+        </label>
+      </div>
+      <div class="form-field">
+        <label for="compare-latency" class="field-label">Latency Tolerance</label>
+        <select id="compare-latency" name="tolerance_for_latency">
+          <option value="low">low (Real-Time / Interactive)</option>
+          <option value="medium" selected>medium (Standard Async)</option>
+          <option value="high">high (Batch / Deep Review)</option>
+        </select>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Evaluate Paradigm Fit</button>
+      </div>
+    </form>
+
+    <div id="compare-result" class="compare-result">
+      <p class="muted-text">Submit workload parameters to calculate AI Agent vs. Agentic AI fit scores.</p>
+    </div>
+  </div>
+</section>
+
+<nav class="tier-pager" aria-label="Curriculum progression">
+  <a class="pager-link" href="/patterns">&larr; Professional Patterns</a>
+  <a class="pager-link pager-next" href="/">Back to Overview &rarr;</a>
+</nav>

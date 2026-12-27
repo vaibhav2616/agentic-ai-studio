@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$page_title</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header id="top-nav" class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <span class="brand-title">$brand_title</span>
+        <span class="brand-badge">$brand_badge</span>
+      </a>
+      <nav aria-label="Primary" class="primary-nav">
+        $nav_links_html
+      </nav>
+      <a class="sibling-link" href="$sibling_url">$sibling_label</a>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    $content_html
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Agentic AI Studio · Local Simulated Mode (Zero External APIs)</span>
+      <span>Default Port: 8002 · Zero External APIs</span>
+    </div>
+  </footer>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
